@@ -1,0 +1,73 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+#app {
+    width: 100%;
+}
+
+/*the color panel */
+#colorPanel {
+    background-color: bisque;
+    display: inline-block;
+    padding: 8px 12px 10px;
+}
+
+#colorPanel h3 {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+/*color block buttons*/
+.color-block {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    margin-right: 4px;
+    cursor: pointer;
+}
+
+.color-block.active {
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.55);
+}
+
+/*fruit description section*/
+#fruitDesc {
+    background-color: aquamarine;
+    padding: 10px 14px;
+    width: 100%;
+    min-height: 40px;
+}
+
+/*individual fruit card*/
+.fruit-card {
+    padding: 8px 4px;
+    margin-bottom: 8px;
+}
+
+.fruit-card h4 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.fruit-card img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.fruit-card p {
+    font-size: 12px;
+    line-height: 1.4;
+}
